@@ -4,7 +4,7 @@
 <details>
   <summary>사용자</summary>
   <ul>
-    <li><a href="#">회원가입</li>
+    <li><a href="https://github.com/AoriProject/Aori-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</li>
     <li><a href="#">링크생성</li>
     <li><a href="#">카카오톡 링크공유</li>
   </ul>
