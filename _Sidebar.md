@@ -2,7 +2,7 @@
 
 ## 📃 API Docs
 <details>
-  <summary>사용자</summary>
+  <summary>1. 사용자</summary>
   <ul>
     <li><a href="https://github.com/AoriProject/Aori-Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</li>
     <li><a href="#">링크생성</li>
@@ -12,18 +12,18 @@
 
 
 <details>
-  <summary>테스트</summary>
+  <summary>2. 테스트</summary>
   <ul>
     <li><a href="#">질문조회</li>
   </ul>
 </details>
 
 <details>
-  <summary>테스트 결과</summary>
+  <summary>3. 테스트 결과</summary>
   <ul>
-    <li><a href="https://github.com/AoriProject/Aori-Server/wiki/1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC-%EB%93%B1%EB%A1%9D">1. 테스트 결과 등록</li>
-    <li><a href="#">2. 테스트 결과 조회</li>
-    <li><a href="#">3. 전체 결과 조회</li>
-    <li><a href="#">4. 테스트 결과 카카오톡 공유</li>
+    <li><a href="https://github.com/AoriProject/Aori-Server/wiki/1.-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC-%EB%93%B1%EB%A1%9D">1.1. 테스트 결과 등록</li>
+    <li><a href="#">1.2. 테스트 결과 조회</li>
+    <li><a href="#">1.3. 전체 결과 조회</li>
+    <li><a href="#">1.4. 테스트 결과 카카오톡 공유</li>
   </ul>
 </details>
